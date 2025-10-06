@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Liceo Sacapulas</title>
+  <style>
+     /* ======== ESTILOS GENERALES ======== */
+    body {
+      font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+      margin: 0; padding: 0;
+      background-color: #f8f9fa;
+      color: #333;
+    }
+    header {
+      background: linear-gradient(135deg, #004080, #0073e6);
+      color: #fff;
+      padding: 40px 20px;
+      text-align: center;
+    }
+    header h1 {
+      margin: 0;
+      font-size: 2.8em;
+    }
+    header p {
+      font-size: 1.2em;
+      margin-top: 10px;
+    }
+
+    /* ======== MENÚ ======== */
+    nav {
+      background: #0066cc;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+    }
+    nav a {
+      color: white;
+      padding: 15px 20px;
+      text-decoration: none;
+      font-weight: bold;
+      transition: 0.3s;
+    }
+    nav a:hover {
+      background: #004080;
+      transform: scale(1.1);
+    }
+
+    /* ======== SECCIONES ======== */
+    section {
+      padding: 60px 20px;
+      max-width: 1100px;
+      margin: auto;
+    }
+    h2 {
+      color: #004080;
+      text-align: center;
+      margin-bottom: 30px;
+      font-size: 2em;
+    }
+
+    /* ======== HERO ======== */
+    .hero {
+      background: url("https://scontent.faqb1-2.fna.fbcdn.net/v/t39.30808-6/475999496_485885761235973_696339427129173511_n.jpg?_nc_cat=108&ccb=1-7&_nc_sid=833d8c&_nc_ohc=_-8RITTIivIQ7kNvwGt0ZTn&_nc_oc=AdnP5NkXlruYqkJ5U7dX0zn71PwXRQZQsSmpgcr9puaJou8RmvuUocp5Ek7EoNBnlpu74LiES4LdxT5MBbGVDZYI&_nc_zt=23&_nc_ht=scontent.faqb1-2.fna&_nc_gid=8jIItLgu4NSMKUcufj1Ivw&oh=00_Afc8IolV8lyNuBTn9o4PIasIU187vrHvwFD31fRYXcdnEg&oe=68E7A49C") no-repeat center center/cover;
+      height: 450px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      color: white;
+      text-shadow: 2px 2px 6px #000;
+      font-size: 2.8em;
+      font-weight: bold;
+      text-align: center;
+      padding: 20px;
+      animation: fadeIn 2s ease-in-out;
+    }
+
+    @keyframes fadeIn {
+      from {opacity: 0;}
+      to {opacity: 1;}
+    }
+
+    /* ======== CARDS ======== */
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 50px;
+    }
+    .card {
+      background: white;
+      border-radius: 10px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+      padding: 20px;
+      text-align: center;
+      transition: transform 0.3s;
+    }
+    .card:hover {
+      transform: translateY(-10px);
+    }
+    .card img {
+      width: 100%;
+      border-radius: 10px;
+      margin-bottom: 15px;
+    }
+    .card h3 {
+      color: #0066cc;
+    }
+
+    /* ======== GALERÍA ======== */
+    .galeria {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      justify-content: center;
+    }
+    .galeria img {
+      width: 300px;
+      height: 200px;
+      object-fit: cover;
+      border-radius: 8px;
+      transition: transform 0.3s;
+    }
+    .galeria img:hover {
+      transform: scale(1.05);
+    }
+
+    /* ======== FOOTER ======== */
+    footer {
+      background: #004080;
+      color: white;
+      text-align: center;
+      padding: 20px;
+      margin-top: 40px;
+    }
+  </style>
+</head>
+<body>
+<header>
+  <h1>Liceo Sacapulas</h1>
+  <p>Educación con excelencia, valores y compromiso</p>
+</header>
+
+<nav>
+  <a href="index.html">Inicio</a>
+  <a href="nosotros.html">Nosotros</a>
+  <a href="carreras.html">Carreras</a>
+  <a href="eventos.html">Eventos</a>
+  <a href="banda.html">Banda Musical</a>
+  <a href="admisiones.html">Admisiones</a>
+  <a href="servicios.html">Servicios</a>
+  <a href="contacto.html">Contacto y ubicación</a>
+</nav>
+<section><h2>Sobre Nosotros</h2>
+<i> <b> <p>En el mes de marzo del año 2001, la junta directiva de la comunidad lingüística Sakapulteka de la Academia de Lenguas Maya de Guatemala, Constituida por las siguientes, personas: <br>
+Jesús Aceytuno Felipe, Presidente; Ofelia Andrea Solís Aceytuno, vicepresidenta; Justa Rufina López Aceytuno, Secretaria; María Dionicio López, Tesorera; Pedro Vásquez Aceytuno, Vocal primero; Cruz Pajarito Lancero 2ª, Vocal segundo; <br>
+dispusieron crear un centro educativo para ayudar a familias necesitadas, entre ellos jóvenes de ambos sexos, y fortalecer a la juventud en el recurso humano para el Idioma Sakapulteko, como objetivo principal del proyecto.<br>
+ dentro de las actividades, se realizó un diagnóstico a personas individuales e instituciones locales y se determino que era necesario la carrera de magisterio Bilingüe Intercultural para implementar el idioma Sakapulteko dentro del pensum de estudios. <br>
+Así fue como se iniciaron los trámites ante las autoridades locales de educación y salud, así mismo se convoco a reuniones maestros y se inicia la recepción de expedientes y seleccionarlos a los catedráticos para optar a cargos y cursos que serán asignados para impartir y para la dirección se hizo entre tres personas,<br>
+ saliendo electo al Profesor de Educación Media Onofre Felipe Gómez, como director, quien funge hasta la fecha, iniciando los trámites ante las autoridades de la Dirección Departamental de Educación y el Ministerio de Educación, con fecha 27 de diciembre del año 2001, fue emitida la Resolución Ministerial No. 151-2001,<br>
+ donde se autoriza la creación y funcionamiento del centro educativo con el nombre de “Liceo Sacapulas” la carrera de Magisterio de Educación Primaria Bilingüe Intercultrual (Sacapulteco-Epañol) con el pensum de estudios de la Malla Curricular. A partir del 2 de enero de2002, se iniciaron las inscripciones para el ciclo escolar y las clases respectivas, <br>
+instalándose en la cofradía San Francisco por no contar con local propio, gracias a los señores de la cofradía de aquel entonces quienes accedieron el espacio para que este centro educativo diera luz verde a las actividades y clases, con el apoyo de los catedráticos. Posteriormente se gestionó <br>
+la carrera de Perito Contador con Orientación en Computación, siendo autorizada bajo la Resolución No. 156-2002, de fecha 16 de agosto de 2002, quien fue gestionada por el señor director del Plantel. Siempre con el lema de “Orden y Disciplina”.<br>
+
+Hasta el año 2005, la junta directiva se constituyo en una Asociación K’aslemal Qa tinimit que quiere decir (Bienestar del Pueblo) como Pedro Vásquez Aceytuno presidente, Jesús Aceytuno Felipe Secretario, Ofelia Andrea Solis Aceituno Tesorera con el objetivo de captar fondos para el mismo centro educativo y en marzo del año 2007, se traslado Liceo Sacapulas, al Colegio Monte de los Olivos por su crecimiento en población escolar y para dar un mejor servicio a la comunidad educativa y se ha entregado varias promociones al pueblo................... El centro educativo Liceo Sacapulas, cumple su XIII aniversario de su fundación, en las carreras de Magisterio de Educación Primaria y perito Contador con XII promociones de Profesionales graduados actualmente.
+
+Actualmente cuenta con Tres carreras las cuales son Magisterio de educación Infantil Bilingüe Intercultural, Perito Contador con Orientación en Computación y Bachiller en ciencias y letras con orientación en Educación.</p></section>
+<footer>
+  <p>&copy; 2025 Liceo Sacapulas | Todos los derechos reservados</p>
+</footer>
+</body>
+</html>

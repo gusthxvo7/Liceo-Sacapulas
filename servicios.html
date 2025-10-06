@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Liceo Sacapulas</title>
+  <style>
+    /* ======== ESTILOS GENERALES ======== */
+    body {
+      font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+      margin: 0; padding: 0;
+      background-color: #f8f9fa;
+      color: #333;
+    }
+    header {
+      background: linear-gradient(135deg, #004080, #0073e6);
+      color: #fff;
+      padding: 40px 20px;
+      text-align: center;
+    }
+    header h1 {
+      margin: 0;
+      font-size: 2.8em;
+    }
+    header p {
+      font-size: 1.2em;
+      margin-top: 10px;
+    }
+
+    /* ======== MENÚ ======== */
+    nav {
+      background: #0066cc;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+    }
+    nav a {
+      color: white;
+      padding: 15px 20px;
+      text-decoration: none;
+      font-weight: bold;
+      transition: 0.3s;
+    }
+    nav a:hover {
+      background: #004080;
+      transform: scale(1.1);
+    }
+
+    /* ======== SECCIONES ======== */
+    section {
+      padding: 60px 20px;
+      max-width: 1100px;
+      margin: auto;
+    }
+    h2 {
+      color: #004080;
+      text-align: center;
+      margin-bottom: 30px;
+      font-size: 2em;
+    }
+
+    /* ======== HERO ======== */
+    .hero {
+      background: url("https://scontent.faqb1-2.fna.fbcdn.net/v/t39.30808-6/475999496_485885761235973_696339427129173511_n.jpg?_nc_cat=108&ccb=1-7&_nc_sid=833d8c&_nc_ohc=_-8RITTIivIQ7kNvwGt0ZTn&_nc_oc=AdnP5NkXlruYqkJ5U7dX0zn71PwXRQZQsSmpgcr9puaJou8RmvuUocp5Ek7EoNBnlpu74LiES4LdxT5MBbGVDZYI&_nc_zt=23&_nc_ht=scontent.faqb1-2.fna&_nc_gid=8jIItLgu4NSMKUcufj1Ivw&oh=00_Afc8IolV8lyNuBTn9o4PIasIU187vrHvwFD31fRYXcdnEg&oe=68E7A49C") no-repeat center center/cover;
+      height: 450px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      color: white;
+      text-shadow: 2px 2px 6px #000;
+      font-size: 2.8em;
+      font-weight: bold;
+      text-align: center;
+      padding: 20px;
+      animation: fadeIn 2s ease-in-out;
+    }
+
+    @keyframes fadeIn {
+      from {opacity: 0;}
+      to {opacity: 1;}
+    }
+
+    /* ======== CARDS ======== */
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 50px;
+    }
+    .card {
+      background: white;
+      border-radius: 10px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+      padding: 20px;
+      text-align: center;
+      transition: transform 0.3s;
+    }
+    .card:hover {
+      transform: translateY(-10px);
+    }
+    .card img {
+      width: 100%;
+      border-radius: 10px;
+      margin-bottom: 15px;
+    }
+    .card h3 {
+      color: #0066cc;
+    }
+
+    /* ======== GALERÍA ======== */
+    .galeria {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      justify-content: center;
+    }
+    .galeria img {
+      width: 300px;
+      height: 200px;
+      object-fit: cover;
+      border-radius: 8px;
+      transition: transform 0.3s;
+    }
+    .galeria img:hover {
+      transform: scale(1.05);
+    }
+
+    /* ======== FOOTER ======== */
+    footer {
+      background: #004080;
+      color: white;
+      text-align: center;
+      padding: 20px;
+      margin-top: 40px;
+    }
+  </style>
+</head>
+<body>
+<header>
+  <h1>Liceo Sacapulas</h1>
+  <p>Educación con excelencia, valores y compromiso</p>
+</header>
+
+<nav>
+  <a href="index.html">Inicio</a>
+  <a href="nosotros.html">Nosotros</a>
+  <a href="carreras.html">Carreras</a>
+  <a href="eventos.html">Eventos</a>
+  <a href="banda.html">Banda Musical</a>
+  <a href="admisiones.html">Admisiones</a>
+  <a href="servicios.html">Servicios</a>
+  <a href="contacto.html">Contacto y ubicación</a>
+</nav>
+<section><h2>Servicios e instalaciones</h2>
+<ul>
+ <div class="galeria">
+<b>   <li>🍩 Tienda</li>
+       <br> <img src="S1.JPG" style="width:500px;height:300px;"> <img src="S2.JPG" style="width:500px;height:300px;"> 
+    <li>💻 Laboratorio de computación</li>
+     <br>     <img src="R (2).JPEG" style="width:500px;height:300px;"> <img src="R (1).JPEG" style="width:500px;height:300px;">
+    <li>⚽ Cancha</li>
+      <br>   <img src="S7.JPG" style="width:500px;height:300px;"> <img src="S8.JPG" style="width:500px;height:300px;"> 
+    <li>🚗 Parqueo privado para estudiantes</li>
+       <br>  <img src="S4.JPG" style="width:500px;height:300px;"> <img src="S5.JPG" style="width:500px;height:300px;">
+ </div>
+</ul>
+</section>
+<footer>
+  <p>&copy; 2025 Liceo Sacapulas | Todos los derechos reservados</p>
+</footer>
+</body>
+</html>
